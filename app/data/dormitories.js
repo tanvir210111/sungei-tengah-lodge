@@ -1,4 +1,4 @@
-﻿export const dormitories = [
+export const dormitories = [
   {
     name: "Sungei Tengah Lodge (ST Lodge)",
     operator: "TG 25 Pte Ltd",
