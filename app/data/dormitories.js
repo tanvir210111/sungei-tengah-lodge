@@ -7,7 +7,7 @@
     phone: "6891 2232",
     whatsapp: "88605172",
     email: "enquiry@stlodge.sg / leasing@sabnamgt.com",
-    notes: "6-pax & 15-pax rooms â€¢ 10 blocks â€¢ Cooking allowed"
+    notes: "6-pax & 15-pax rooms • 10 blocks • Cooking allowed"
   },
   {
     name: "Westlite Woodlands Dormitory",

@@ -308,6 +308,7 @@ export default function HomePage() {
 
       {/* Islandwide Directory */}
       <section className="section directory-section" id="directory">
+        <div className="directory-bg-sticky" aria-hidden="true" />
         <div className="container">
           <div className="section-header">
             <span className="eyebrow">Islandwide Network</span>
