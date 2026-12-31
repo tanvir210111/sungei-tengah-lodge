@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sungei Tengah Lodge (ST Lodge) | Singapore Foreign Worker Dormitory & Leasing Directory</title>
+  <meta name="description" content="Official-style leasing portal and Singapore foreign worker dormitory directory featuring Sungei Tengah Lodge (500 Old Choa Chu Kang Road) and 40+ MOM-compliant worker accommodations across West, North, East & Central Singapore." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span>📍 500 Old Choa Chu Kang Road, Singapore 698924</span>
+        <span class="divider">•</span>
+        <span>MOM &amp; FEDA Compliant Purpose-Built Dormitory</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+6568912232">📞 +65 6891 2232</a>
+        <a href="https://wa.me/6588605172?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20worker%20dormitory%20bed%20availability." target="_blank" rel="noopener" class="topbar-wa">WhatsApp Leasing: +65 8860 5172</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-mark">ST</div>
+        <div class="brand-text">
+          <strong>Sungei Tengah Lodge</strong>
+          <span>Singapore Worker Housing &amp; Leasing</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#featured">Sungei Tengah Lodge</a>
+        <a href="#directory">Dormitory Directory</a>
+        <a href="#quote">Bulk Quote</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#quote" class="btn btn-primary btn-sm">Request Bed Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge">Singapore's Largest Purpose-Built Dormitory</div>
+        <h1>Fast, Compliant Worker Accommodation Across Singapore</h1>
+        <p class="hero-sub">
+          Direct leasing enquiries for <strong>Sungei Tengah Lodge (ST Lodge)</strong> — 6-pax &amp; 15-pax rooms available — plus instant access to 40+ verified Purpose-Built &amp; Factory-Converted Dormitories islandwide.
+        </p>
+        <div class="hero-actions">
+          <a href="https://wa.me/6588605172?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%206-pax%20or%2015-pax%20rooms%20at%20Sungei%20Tengah%20Lodge." target="_blank" rel="noopener" class="btn btn-whatsapp">
+            WhatsApp Leasing (+65 8860 5172)
+          </a>
+          <a href="#directory" class="btn btn-outline">Browse All Dormitories</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>25,000+</strong>
+            <span>Bed Capacity (ST Lodge)</span>
+          </div>
+          <div class="stat">
+            <strong>10 Blocks</strong>
+            <span>Purpose-Built Facilities</span>
+          </div>
+          <div class="stat">
+            <strong>40+</strong>
+            <span>Islandwide Dorm Listings</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Quote Card -->
+      <div class="hero-card" id="quote">
+        <h2>Request Bed Availability</h2>
+        <p>For HR managers, contractors &amp; employers. Get an instant response via WhatsApp or Email.</p>
+        <form id="quoteForm" class="quote-form">
+          <div class="form-group">
+            <label for="companyName">Company Name *</label>
+            <input type="text" id="companyName" placeholder="e.g. ABC Construction Pte Ltd" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="workerCount">Number of Workers *</label>
+              <input type="number" id="workerCount" min="1" placeholder="e.g. 15" required />
+            </div>
+            <div class="form-group">
+              <label for="sector">Industry Sector</label>
+              <select id="sector">
+                <option value="Construction">Construction</option>
+                <option value="Marine Shipyard">Marine Shipyard</option>
+                <option value="Process / Oil & Gas">Process / Oil &amp; Gas</option>
+                <option value="Manufacturing">Manufacturing</option>
+                <option value="Services / Logistics">Services / Logistics</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="preferredArea">Preferred Region</label>
+              <select id="preferredArea">
+                <option value="Sungei Tengah / Choa Chu Kang">Sungei Tengah / CCK</option>
+                <option value="Tuas / Jurong (West)">Tuas / Jurong (West)</option>
+                <option value="Woodlands / Kranji / Mandai (North)">Woodlands / Mandai (North)</option>
+                <option value="Changi / Tampines / Kaki Bukit (East)">Changi / Tampines (East)</option>
+                <option value="Central / MacPherson / Kallang">Central / Kallang</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="roomType">Room Preference</label>
+              <select id="roomType">
+                <option value="6-Pax Room">6-Pax Room</option>
+                <option value="15-Pax Room">15-Pax Room</option>
+                <option value="12-Pax Room">12-Pax Room</option>
+                <option value="Any Available">Any Available</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-whatsapp btn-full">Send Enquiry via WhatsApp</button>
+            <button type="button" id="emailQuoteBtn" class="btn btn-secondary btn-full">Send via Email (leasing@sabnamgt.com)</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Flagship Dormitory -->
+  <section class="section featured-section" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Flagship Accommodation</span>
+        <h2>Sungei Tengah Lodge (ST Lodge)</h2>
+        <p>Located at 500 Old Choa Chu Kang Road, Singapore 698924 — managed by TG 25 Pte Ltd.</p>
+      </div>
+
+      <div class="featured-grid">
+        <div class="featured-info">
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="feature-icon">🏢</div>
+              <div>
+                <h3>10 Residential Blocks</h3>
+                <p>Large-scale purpose-built housing designed for comfort, ventilation, and MOM compliance.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🍳</div>
+              <div>
+                <h3>Kitchen &amp; Cooking Allowed</h3>
+                <p>Dedicated cooking facilities alongside on-site canteens, minimarts, and supermarkets.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🏥</div>
+              <div>
+                <h3>Medical &amp; Recreation On-Site</h3>
+                <p>Equipped with on-site medical clinic support, cricket/soccer courts, and common areas.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🛏️</div>
+              <div>
+                <h3>Flexible Room Configurations</h3>
+                <p>6-pax and 15-pax rooms available for corporate leasing with online worker submission support.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="featured-contact-box">
+          <h3>Direct Leasing &amp; Management Contacts</h3>
+          <ul class="contact-details">
+            <li><span>Address:</span> <strong>500 Old Choa Chu Kang Road, Singapore 698924</strong></li>
+            <li><span>Operator:</span> <strong>TG 25 Pte Ltd</strong></li>
+            <li><span>Office Tel:</span> <a href="tel:+6568912232">+65 6891 2232</a></li>
+            <li><span>WhatsApp (Leasing):</span> <a href="https://wa.me/6588605172" target="_blank" rel="noopener">+65 8860 5172</a> / <a href="https://wa.me/6588645561" target="_blank" rel="noopener">+65 8864 5561</a></li>
+            <li><span>Emails:</span> <a href="mailto:leasing@sabnamgt.com">leasing@sabnamgt.com</a> &bull; <a href="mailto:enquiry@stlodge.sg">enquiry@stlodge.sg</a> &bull; <a href="mailto:leasing@cjenquiry.page">leasing@cjenquiry.page</a></li>
+          </ul>
+          <a href="https://wa.me/6588605172?text=Hi%2C%20I%20am%20interested%20in%20leasing%20beds%20at%20Sungei%20Tengah%20Lodge." target="_blank" rel="noopener" class="btn btn-whatsapp btn-full">
+            Chat on WhatsApp Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Islandwide Directory -->
+  <section class="section directory-section" id="directory">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Islandwide Network</span>
+        <h2>Singapore Foreign Worker Dormitory Directory</h2>
+        <p>Search by dormitory name, road, postal code, or filter by region to contact leasing teams directly.</p>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Search dormitory, road, postal code, or operator (e.g. Tuas, Westlite, 636946)..." />
+        </div>
+        <div class="region-tabs" id="regionTabs">
+          <button class="tab active" data-region="All">All Regions</button>
+          <button class="tab" data-region="West">West (Tuas / Jurong / CCK)</button>
+          <button class="tab" data-region="North">North (Woodlands / Kranji / Mandai)</button>
+          <button class="tab" data-region="East">East (Changi / Tampines / Kaki Bukit)</button>
+          <button class="tab" data-region="Central">Central / Other</button>
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <span id="resultsCount">Showing all dormitories</span>
+      </div>
+
+      <div class="dorm-grid" id="dormGrid">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Common Questions</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>Is cooking allowed at Sungei Tengah Lodge?</h3>
+          <p>Yes, designated kitchen and cooking facilities are available for residents, in addition to on-site canteens and minimarts.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Where is Sungei Tengah Lodge located?</h3>
+          <p>It is located at 500 Old Choa Chu Kang Road, Singapore 698924 (Lim Chu Kang / West region), spanning 10 residential blocks.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Who operates Sungei Tengah Lodge?</h3>
+          <p>The dormitory is operated by TG 25 Pte Ltd and is recognized as Singapore's largest purpose-built foreign worker dormitory (PBD).</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do companies submit worker lists for bed leasing?</h3>
+          <p>Employers can submit worker lists online or coordinate directly via the leasing WhatsApp (+65 8860 5172) or email (leasing@sabnamgt.com) without complicated paperwork.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Sungei Tengah Lodge &amp; Singapore Dormitory Directory</strong>
+        <p>500 Old Choa Chu Kang Road, Singapore 698924 &bull; Leasing: +65 8860 5172 &bull; Tel: +65 6891 2232</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:leasing@sabnamgt.com">leasing@sabnamgt.com</a>
+        <a href="mailto:enquiry@stlodge.sg">enquiry@stlodge.sg</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
