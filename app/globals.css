@@ -445,29 +445,9 @@ body {
 /* Directory Filter */
 .directory-section {
   position: relative;
-  overflow-x: clip;
-}
-
-.directory-bg-wrap {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.directory-bg-sticky {
-  position: sticky;
-  top: 0;
-  height: 100vh;
-  width: 100%;
   background:
     linear-gradient(180deg, rgba(248, 250, 252, 0.84) 0%, rgba(248, 250, 252, 0.72) 50%, rgba(248, 250, 252, 0.86) 100%),
-    url('/assets/hero-bg.jpg') center center / cover no-repeat;
-}
-
-.directory-section .container {
-  position: relative;
-  z-index: 1;
+    url('/assets/hero-bg.jpg') center center / cover no-repeat fixed;
 }
 
 .filter-bar {
@@ -883,7 +863,8 @@ body {
     padding: 44px 0;
   }
 
-  .directory-bg-sticky {
+  .directory-section {
+    background-attachment: scroll;
     background-position: 18% center;
   }
 
