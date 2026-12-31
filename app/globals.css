@@ -446,25 +446,28 @@ body {
 .directory-section {
   position: relative;
   overflow-x: clip;
-  padding-top: 0;
+}
+
+.directory-bg-wrap {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
 }
 
 .directory-bg-sticky {
   position: sticky;
   top: 0;
   height: 100vh;
-  margin-bottom: -100vh;
+  width: 100%;
   background:
     linear-gradient(180deg, rgba(248, 250, 252, 0.84) 0%, rgba(248, 250, 252, 0.72) 50%, rgba(248, 250, 252, 0.86) 100%),
     url('/assets/hero-bg.jpg') center center / cover no-repeat;
-  pointer-events: none;
-  z-index: 0;
 }
 
 .directory-section .container {
   position: relative;
   z-index: 1;
-  padding-top: 64px;
 }
 
 .filter-bar {
@@ -878,14 +881,6 @@ body {
 
   .section {
     padding: 44px 0;
-  }
-
-  .directory-section {
-    padding-top: 0;
-  }
-
-  .directory-section .container {
-    padding-top: 44px;
   }
 
   .directory-bg-sticky {
