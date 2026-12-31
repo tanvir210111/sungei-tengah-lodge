@@ -2,7 +2,7 @@
 
 এই ফাইলটিতে `sungei-tengahlodge.com`-এর মালিকদের কাছে নতুন ওয়েবসাইটটি সেল করার জন্য প্রস্তুত করা **WhatsApp** এবং **Email** মেসেজ টেমপ্লেট দেওয়া হলো।
 
-> **গুরুত্বপূর্ণ:** মেসেজ পাঠানোর আগে পুরো ফোল্ডারটি (`index.html`, `styles.css`, `app.js`) **Netlify Drop** (`https://app.netlify.com/drop`) বা **Vercel**-এ আপলোড করে একটি লাইভ ডেমো লিংক তৈরি করে নিন, তারপর `[YOUR_DEMO_LINK]` জায়গায় সেই লিংকটি বসিয়ে দিন।
+> **গুরুত্বপূর্ণ:** মেসেজ পাঠানোর আগে পুরো ফোল্ডারটি (`index.html`, `styles.css`, `app.js`) **Netlify Drop** (`https://app.netlify.com/drop`) বা **Vercel**-এ আপলোড করে একটি লাইভ ডেমো লিংক তৈরি করে নিন, তারপর `https://sungei-tengah-lodge.vercel.app/` জায়গায় সেই লিংকটি বসিয়ে দিন।
 
 ---
 
@@ -15,9 +15,9 @@ You already have great listings and high-intent traffic, but right now the site 
 
 I took the initiative to build a modern, mobile-friendly demo redesign specifically for your site (with your exact Sungei Tengah Lodge & 40+ dormitory listings, region filters, a bulk bed-quote form, and one-click WhatsApp enquiry buttons):
 
-👉 Live Demo: [YOUR_DEMO_LINK]
+👉 Live Demo: https://sungei-tengah-lodge.vercel.app/
 
-If you like how it looks and want to turn more visitors into WhatsApp leasing enquiries, I'd be happy to transfer and set it up on sungei-tengahlodge.com for a very reasonable one-time fee.
+If you like how it looks and want to turn more visitors into WhatsApp leasing enquiries, I'd be happy to transfer and set it up on sungei-tengahlodge.com for a very reasonable one-time fee. Also, if you'd like any changes, extra details, or custom adjustments, those can easily be made as well.
 
 Let me know what you think!
 ```
@@ -43,7 +43,7 @@ I put together a working redesign prototype using your existing listings to show
 - Searchable & region-filtered directory (West, North, East, Central) with 1-click WhatsApp buttons on every card
 - Clean mobile-friendly corporate design
 
-Live Demo Link: [YOUR_DEMO_LINK]
+Live Demo Link: https://sungei-tengah-lodge.vercel.app/
 
 If you'd like to use this new version on sungei-tengahlodge.com, I can deploy it for you quickly for a simple one-time fee (no heavy agency pricing).
 
