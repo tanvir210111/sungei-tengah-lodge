@@ -207,7 +207,7 @@ body {
 .hero {
   background:
     linear-gradient(90deg, rgba(15, 23, 42, 0.68) 0%, rgba(15, 23, 42, 0.45) 55%, rgba(15, 23, 42, 0.32) 100%),
-    url('/assets/hero-bg.jpg') center center / cover no-repeat;
+    url('/assets/hero-bg.webp') center center / cover no-repeat;
   color: #fff;
   padding: 64px 0;
 }
@@ -845,7 +845,7 @@ body {
     padding: 36px 0 44px;
     background:
       linear-gradient(180deg, rgba(15, 23, 42, 0.62) 0%, rgba(15, 23, 42, 0.42) 48%, rgba(15, 23, 42, 0.65) 100%),
-      url('/assets/hero-bg.jpg') 18% 55% / cover no-repeat;
+      url('/assets/hero-bg.webp') center 42% / cover no-repeat;
   }
 
   .hero-grid {
